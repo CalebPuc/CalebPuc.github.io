@@ -292,21 +292,33 @@ footer .wrap { padding-block: 28px 40px; color: var(--muted); font-size: 0.88rem
             <p>Second, I built a retrieval-augmented generation (RAG) system. It turns 10,570 Wikipedia passages into embeddings, finds the passage most relevant to each question in about <span class="metric">10 ms</span>, and gives it to the Phi-2 model as context. That raised question-answering accuracy from 21% to <span class="metric">58%</span>.</p>
           </article>
           <article class="project">
-            <span class="pill">In progress</span>
-            <h3>Autonomous Patrol Robot</h3>
-            <div class="meta">ROS 2 &middot; Python &middot; Kinova arm &middot; Fall 2026</div>
-            <p>A ROS 2 robot, programmed in Python and built around a modified Kinova robotic arm for Intro to Robotics. It patrols an area, notices when someone comes near, and heckles them with spoken warnings until they leave. Then it goes back to its patrol route.</p>
-            <figure class="clip">
-              <video src="media/kinova-writes-crp.mp4" poster="media/kinova-writes-crp.jpg" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="Kinova robotic arm drawing the letters C, R, and P on a whiteboard"></video>
-              <figcaption>My midterm: programming the arm to write my initials, CRP, on a whiteboard (sped up 3&times;).</figcaption>
+            <h3>Teaching AI to Recognize NASA's X-59</h3>
+            <div class="meta">Python &middot; PyTorch &middot; Stable Diffusion &middot; LoRA &middot; CLIP &middot; Fall 2026</div>
+            <p>NASA's X-59 is a one-of-a-kind jet, so there are few photos to train an image classifier on. For my solo Applied Machine Learning final project, I tested whether AI-generated pictures could fill the gap. I adapted Stable Diffusion to the X-59 with LoRA, used CLIP to filter the results, and trained classifiers to pick the X-59 out from nine other aircraft.</p>
+            <p>With only 10 real photos, the best mix of real and generated images raised the X-59 F1 score (a combined measure of missed aircraft and false alarms) from 0.79 to <span class="metric">0.89</span> on real photos the model had never seen. I ran <span class="metric">78 experiments</span> on a GPU cluster, and built the X-59 dataset from NASA's public image library, keeping 61 of 1,107 search results.</p>
+            <figure class="shot">
+              <img src="media/x59-real-vs-generated.jpg" width="804" height="354" loading="lazy" alt="Top row: three real NASA photos of the X-59 in flight. Bottom row: three AI-generated images of a similar white, needle-nosed jet.">
+              <figcaption>Top: real NASA photos of the X-59. Bottom: images from my adapted generator, flaws and all.</figcaption>
             </figure>
+            <span class="more"><a href="https://github.com/CalebPuc/x59-synthetic-data" target="_blank" rel="noopener">See the code on GitHub</a> &middot; <a href="https://youtu.be/6ssPD6f13lA" target="_blank" rel="noopener">Watch the demo</a></span>
           </article>
           <article class="project">
-            <span class="pill">In progress</span>
+            <h3>The Insultinel: Guard Robot</h3>
+            <div class="meta">ROS 2 &middot; MoveIt &middot; Python &middot; Gazebo &middot; Docker &middot; Team of 3 &middot; Fall 2026</div>
+            <p>A Kinova robotic arm wearing a 3D-printed talking face that looks for people who aren't wearing Duke gear and insults them. It was our Intro to Robotics final project. My teammates built the vision system and the talking face. I built the robot's decision-making and arm control, plus the Gazebo simulation.</p>
+            <p>My state machine patrols, confirms a target across several camera frames, lunges, and returns to its post. If a sensor goes stale or a move fails, it goes quiet and stops until a person restarts it. The full patrol-and-lunge behavior runs on the simulated arm. In our live demo, the real arm held a fixed pose while the camera triggered the insults.</p>
+            <p>The team's system linked a Windows laptop, a Linux machine, and a Raspberry Pi over TCP, and the simulation package has <span class="metric">67 automated tests</span>.</p>
+            <figure class="clip">
+              <video src="media/kinova-writes-crp.mp4" poster="media/kinova-writes-crp.jpg" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="Kinova robotic arm drawing the letters C, R, and P on a whiteboard"></video>
+              <figcaption>From my midterm: programming the arm to write my initials, CRP, on a whiteboard (sped up 3&times;).</figcaption>
+            </figure>
+            <span class="more"><a href="https://youtu.be/l_Cug36oG2E" target="_blank" rel="noopener">Watch the simulation</a> &middot; <a href="https://youtu.be/DeNTQPXtL2U" target="_blank" rel="noopener">See the real robot</a> &middot; <a href="https://github.com/CalebPuc/Insultinel_Kinova_Arm" target="_blank" rel="noopener">Code on GitHub</a></span>
+          </article>
+          <article class="project">
             <h3>Vengeful Glory</h3>
             <div class="meta">Unity &middot; C# &middot; 2D dungeon crawler &middot; Team of 3 &middot; Fall 2026</div>
             <p>A dungeon crawler told from the other side. You play a side boss who is tired of being farmed for XP by the hero, so you leave your room, defeat other bosses, collect loot, and level up until you're strong enough to hunt the hero down.</p>
-            <p>I'm building it in Unity and C# with two teammates for Computer Game Design: combat with attack cooldowns, XP and item progression, enemies that are hostile or neutral depending on their intelligence, and dungeon zones that unlock with the items you find. Before this, I made two smaller games in PICO-8.</p>
+            <p>I built it in Unity and C# with two teammates as our Computer Game Design final project: combat with attack cooldowns, XP and item progression, enemies that are hostile or neutral depending on their intelligence, and dungeon zones that unlock with the items you find. Before this, I made two smaller games in PICO-8.</p>
           </article>
           <article class="project">
             <h3>Systems Projects: OS, CPU, and Networking</h3>
