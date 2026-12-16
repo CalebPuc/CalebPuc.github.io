@@ -139,6 +139,7 @@ figure { margin: 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .pair img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
 .project.wide { grid-column: 1 / -1; }
+.project.wide .shot img { max-width: 100%; }
 @media (min-width: 761px) {
   .pair.fill { flex: 1; display: flex; flex-direction: column; }
   .pair.fill img { flex: 1 1 0; min-height: 230px; height: 0; aspect-ratio: auto; }
@@ -409,6 +410,10 @@ footer .wrap { padding-block: 28px 40px; color: var(--muted); font-size: 0.88rem
             <h3>Quantum Annealing Flight Scheduler</h3>
             <div class="meta">Python &middot; D-Wave Ocean SDK &middot; 2023&ndash;2024</div>
             <p>Framed the problem of assigning aircraft to flights as a QUBO optimization, solved it on a quantum annealer, and compared the results with classical solvers.</p>
+            <figure class="shot">
+              <a href="media/flight-schedule.png" target="_blank" rel="noopener"><img src="media/flight-schedule.png" width="1938" height="638" loading="lazy" alt="Two timelines of one day of flights for nine aircraft, side by side: the schedule flown by the airline and the schedule found by annealing. Blue bars are A319 jets with 124 seats and orange bars are E190 jets with 99 seats, each labeled BOS or DCA."></a>
+              <figcaption>One day of the 2013 US Airways Shuttle: the schedule the airline flew (left) and one found by simulated annealing (right). Passenger numbers and costs are illustrative.</figcaption>
+            </figure>
           </article>
         </div>
       </div>
