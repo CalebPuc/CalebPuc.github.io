@@ -136,6 +136,12 @@ figure { margin: 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .pair img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
 .project.wide { grid-column: 1 / -1; }
+@media (min-width: 761px) {
+  .pair.fill { flex: 1; display: flex; flex-direction: column; }
+  .pair.fill img { flex: 1 1 0; min-height: 230px; height: 0; aspect-ratio: auto; }
+  .pair.fill img:first-child { object-position: center 60%; }
+  .pair.fill img:last-child { object-position: center 48%; }
+}
 .pullquote { margin: 0; display: flex; gap: 14px; align-items: center; background: var(--deck); color: var(--deck-fg); border-radius: 8px; padding: 16px; }
 .pullquote img { flex: none; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; object-position: center 35%; }
 .pullquote blockquote { margin: 0; }
@@ -371,7 +377,7 @@ footer .wrap { padding-block: 28px 40px; color: var(--muted); font-size: 0.88rem
             <h3>Silicon Wafer Etch and Lab Automation</h3>
             <div class="meta">KiCad &middot; LabVIEW &middot; Cleanroom fabrication &middot; Fall 2026</div>
             <p>For Microelectronic Devices &amp; Circuits, I designed an etch pattern in KiCad, exported it as a Gerber file, and etched it into a silicon wafer in Duke's cleanroom: my initials and a sword. In a later lab, I used LabVIEW to control a power supply, automating the measurement sweeps and graphing the results.</p>
-            <div class="pair">
+            <div class="pair fill">
               <img src="media/wafer-crp.jpg" width="800" height="892" loading="lazy" alt="Silicon wafer etched with the letters CRP and a sword">
               <img src="media/cleanroom.jpg" width="700" height="1204" loading="lazy" alt="Caleb in a full cleanroom suit, mask, and goggles, taking a mirror selfie">
             </div>
